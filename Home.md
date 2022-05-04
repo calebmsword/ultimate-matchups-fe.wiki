@@ -4,8 +4,9 @@ Welcome to the ultimate-matchups-fe wiki! This will be an info dump for now. I'l
 When people access the API to collect MU charts from the userbase, there needs to be a system in place to filter out charts released by skilled/knowledgeable players. Without such a system, it would be possible for inexperienced players to taint the results with unlikely/uninformed charts, or for players to “campaign” by spamming the site with multiple charts to inflate/deflate a character’s MU scores. The solution is to create a verification system not unlike that of Twitter, where users can apply to be denoted as "verified" (NAME PENDING). This will indicate that they are either
  1. a player who has achieved significant competitive success in the community
  2. a player who has demonstrated strong knowledge about the game
+With this system in place, analysts will be able to access the API and choose to filter the results with "trustworthy" data.
 
-A person who made MU chart-based tier lists in the past (see this spreadsheet) used the following criteria to determine whether he should add a player’s MU chart to the spreadsheet:
+A person (who goes by the name PureFire) who made MU chart-based tier lists in the past used the following criteria to determine whether he should add a player’s MU chart to the spreadsheet:
  - Ranked on the PGR or Orionrank during Ultimate's lifespan		
  - Players listed as a Hidden Boss on Orionstats 2020 or 2021 TTS		
  - Players who qualified for Orionrank 2015 - 2021 (see TTS sheets)		

@@ -1,6 +1,6 @@
 Welcome to the ultimate-matchups-fe wiki! This will be an info dump for now. I'll considering organizing this in the future.
 
-### What does it mean for a user to be verified?
+## What does it mean for a user to be verified?
 When people access the API to collect MU charts from the userbase, there needs to be a system in place to filter out charts released by skilled/knowledgeable players. Without such a system, it would be possible for inexperienced players to taint the results with unlikely/uninformed charts, or for players to “campaign” by spamming the site with multiple charts to inflate/deflate a character’s MU scores. The solution is to create a verification system not unlike that of Twitter, where users can apply to be denoted as "verified" (NAME PENDING). This will indicate that they are either
  1. a player who has achieved significant competitive success in the community
  2. a player who has demonstrated strong knowledge about the game
@@ -30,3 +30,17 @@ This criteria is effective at filtering out “skilled” players (players who a
  - Commentators
  - Tournament Organizers
  - Content creators
+
+
+## What languages do want to translate the site in?
+I want as many as possible. However, there are six languages I have deemed critical:
+  - English
+  - Japanese
+  - Spanish
+  - French
+  - German
+  - Dutch
+
+The United States, Japan, Mexico and France are the best regions in the world to play Super Smash Bros. Ultimate, as all of these regions have regular tournaments and multiple internationally-recognized competitors. There is also significant talent in the Netherlands and Germany.
+
+It is continually astounds me that there seems to be no Chinese-speaking players who have had competitive success in Smash. [They do run tournaments over there](https://www.youtube.com/watch?v=3SlM9pNdsN0)... I'm tempted to include Mandarin in the list of critical languages just because of the enormous population over there. I dunno.

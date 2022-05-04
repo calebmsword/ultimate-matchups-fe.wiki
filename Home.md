@@ -47,3 +47,27 @@ The United States, Japan, Mexico and France are the best regions in the world to
 It is continually astounds me that there seems to be no Chinese-speaking players who have had competitive success in Smash. [They do run tournaments over there](https://www.youtube.com/watch?v=3SlM9pNdsN0)... I'm tempted to include Mandarin in the list of critical languages just because of the enormous population over there. I dunno.
 
 Looks like Red can speak Tagalog and Waray Waray, so we'll get those off the bat, woohoo!
+
+### What do the numbers mean in MU charts?
+Our recommendations are to priamrily use the tiers +/-1, +/-2, and even. For matchups that are advantageous for one character but not overwhelmingly so, use +/-1. For matchups that are advantageous enough to the losing player may want to consider picking a different character, choose +/-2. If the matchup is more extreme, then use +/-3 or +/-4.
+
+It is extremely rare for players to deem a matchup +5 or +6. While we allow users to deem a matchup that poor, we encourage severe discretion when considering these evaluations.
+
+### What is Even/Losing?
+Some players like to introduce heavy granularity for matchups that are close to even, or to represent matchups where they lack confidence in whether a matchup is favorable for one character or even. We want to make it possible for these players to still use this application. Introducing matchups this precisely is not common among the playerbase and we don't think that most users will find the need for this tier. But we still wanted to allow it for the players who like using it.
+
+### This is all quite vague. Can you be more precise about the meaning of each tier?
+Sure! Our recommended interpretation is the following: assuming two players are of equal skill and play 100 matches for a given matchup, the expected win/loss ratio is:
+	-2.0: 40/60
+	-1.0: 55/45
+	   0: 50/50
+	+1.0: 55/45
+	+2.0: 60/40
+
+Following this pattern, you can see that a +3 would equate to 65/35, a +4 would equate to 70/30, and so on. The half tiers are as you'd expect:
+	-1.5: 57.5/42.5
+	-0.5: 52.5/47.5
+	+0.5: 47.5/52.5
+	+1.5: 42.5/47.5
+
+Then Even/Losing would represent an expected win/loss ratio of 51.25/48.75.

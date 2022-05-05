@@ -7,7 +7,7 @@ When people access the API to collect MU charts from the userbase, there needs t
 
 With this system in place, analysts will be able to access the API and choose to filter the results with "trustworthy" data. 
 
-The verification process is something we will have to plan out. For now, players will be able to request a verification in their settings page. The user can provide a message that gives an explanation as to who they are and why they think they deserve to be verified. From there, the request will be pending until a user with a MANAGER role approves or denies the request. We will use email to communicate with the user in order to do a "background check" on the user to see if they are who they say are.
+The verification process is something we will have to plan out. For now, players will be able to request a verification in their settings page. The user can provide a message that gives an explanation as to who they are and why they think they deserve to be verified. From there, the request will be pending until a user with a MANAGER role approves or denies the request. We will use email to communicate with the user while performing a "background check" on the user to see if they are who they say are.
 
 A person (who goes by the name PureFire) who made MU chart-based tier lists in the past used the following criteria to determine whether he should add a player’s MU chart to the spreadsheet:
  - Ranked on the PGR or Orionrank during Ultimate's lifespan		

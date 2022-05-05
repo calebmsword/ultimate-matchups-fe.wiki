@@ -60,8 +60,12 @@ Our recommendations are to primarily use the tiers ±1, ±2, and even. For match
 
 It is extremely rare for players to deem a matchup ±5 or ±6. While we the editor will allow for such extreme matchup evaluations, we encourage severe discretion when considering them.
 
-### What is Even/Losing?
-Some players feel confident enough in their matchup evaluations that they use increased granularity than what is possible with the +0.5/0/-0.5 system. Or in some cases, it seems to be used to reflect a lack of confidence or "fuzziness" in the chart (for cases where a player is like "I _think_ this matchup is even, but if anybody wins, it's my character, and I want to reflect that possibility in my chart"). Delineating matchups this precisely is not common among the playerbase and I don't think that most users will find the need for this tier. But we still wanted to allow it for the players who like using it.
+### What is Even/Losing and Even/Winning?
+Some players introduce a tier with a name like this (or similar names like "Even/Slight Loss" or "Even or Losing"). There are two ways I've seen players use such a tier:
+ 1. Some players feel confident enough in their matchup evaluations that they want even more granularity than what is possible with the +0.5/0/-0.5 system
+ 2. Or in some cases, it seems to be used to reflect a lack of confidence or "fuzziness" in the chart (for cases where a player is like "I _think_ this matchup is even, but if anybody wins, it's my character, and I want to reflect that possibility in my chart")
+
+Delineating matchups this precisely is not common among the playerbase and I don't think that most users will find the need for this tier. But we still wanted to allow it for the players who like using it.
 
 ### This is all quite vague. Can you be more precise about the meaning of each tier?
 Sure! Our recommended interpretation is the following: assuming two players are of equal skill and play 100 matches for a given matchup, the expected win/loss ratio is:

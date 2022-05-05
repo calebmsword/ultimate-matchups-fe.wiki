@@ -5,8 +5,8 @@ It is extremely rare for players to deem a matchup ±5 or ±6. While we the edit
 
 ### What is Even/Losing and Even/Winning?
 Some players introduce a tier with a name like this (or similar names like "Even/Slight Loss" or "Even or Losing"). There are two ways I've seen players use such a tier:
- 1. Some players feel confident enough in their matchup evaluations that they want even more granularity than what is possible with the +0.5/0/-0.5 system
- 2. Or in some cases, it seems to be used to reflect a lack of confidence or "fuzziness" in the chart (for cases where a player is like "I _think_ this matchup is even, but if anybody wins, it's my character, and I want to reflect that possibility in my chart")
+ 1. Some players like having even more granularity than what is possible with the +0.5/0/-0.5 system
+ 2. Some players want to indicate a lack of confidence or "fuzziness" in the chart (for cases where a player is like "I _think_ this matchup is even, but if anybody wins, it's my character")
 
 Delineating matchups this precisely is not common among the playerbase and I don't think that most users will find the need for this tier. But we still wanted to allow it for the players who like using it.
 

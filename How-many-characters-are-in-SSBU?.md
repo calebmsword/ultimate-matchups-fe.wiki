@@ -43,7 +43,7 @@ In case you were curious, here is my personal opinion:
 In my opinion, Pyra and Mythra are just extensions of each other's moveset and should be considered one character when creating MU charts. The same goes for Pokemon Trainer. I don't make a separate character slot for Fox if my opponent chooses to never use Fox's Utilt, do I? The same goes for Pokemon Trainer and Pyra/Mythra.
 
 ## Okay, so how many characters are in Super Smash Bros. Ultimate?
-### If a players sets the toggles so that all Echo Fighters are Character-Swap characters are distinct, then there are **91** characters in Super Smash Bros. Ultimate.
+**If a players sets the toggles so that all Echo Fighters are Character-Swap characters are distinct, then there are 91 characters in Super Smash Bros. Ultimate.**
 
 ## One more thing about character swap
 Some players who consider the three Pokemon to be distinct characters when creating matchup charts have an unfortunate habit that I personally do not like, and I hope to discourage the practice in the About page on the web site. This practice is ranking the individual Pokemon based on how effectively they counter the opponent when the Pokemon is only used in the situations where it is strong.

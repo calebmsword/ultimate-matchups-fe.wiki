@@ -1,4 +1,4 @@
-## What languages do want to translate the site in?
+## What languages do we want to translate the site in?
 I want as many as possible. However, there are six languages I have deemed critical:
   - English
   - Japanese

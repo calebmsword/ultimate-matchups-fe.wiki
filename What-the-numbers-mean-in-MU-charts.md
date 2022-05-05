@@ -1,4 +1,4 @@
-## Recommendations for most players
+### Recommendations for most players
 Our recommendations are to primarily use the ±1, ±2 and 0 tiers. Use the "0" tier for matchups that even; that is, matchups that do not provide a significant advantage for either character. For matchups that are advantageous for one character but not overwhelmingly so, use ±1. For matchups that are disadvantageous enough for the losing player that they may want to consider picking a different character, choose ±2. If the matchup is more extreme, then use ±3 or ±4.
 
 It is extremely rare for players to deem a matchup ±5 or ±6. While we the editor will allow for such extreme matchup evaluations, we encourage severe discretion when considering them.

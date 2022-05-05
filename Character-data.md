@@ -100,6 +100,6 @@ Divide by 10 to get the 0-indexed position of the character. This will lead to s
  - Pyra
  - Mythra
 
-These characters don't have positions on the character select screen. You can select Pyra/Mythra on the character select screen, but during gameplay, the two characters are wholly complete characters that you can switch between at will. Pokemon Trainer can be selected, but he is really three full-fledged characters (Squirtle, Ivysaur, and Charizard) that you can switch between at will. Some people like to rank the characters individually on their MU charts and tier lists, since a player _could_ choose to play only Pyra and never switch to Mythra.
+These characters don't have positions on the character select screen. You can select Pyra/Mythra on the character select screen, but during gameplay, the two characters are wholly complete characters that you can switch between at will. Pokemon Trainer can be selected, but they are really three full-fledged characters (Squirtle, Ivysaur, and Charizard) that you can switch between at will. Some people like to rank the characters individually on their MU charts and tier lists, since a player _could_ choose to play only Pyra and never switch to Mythra.
 
 So if these individual characters are shown in the MU chart editor and the user sorts the unplaced characters by character select screen position, we will place Pyra and Mythra directly next to Pyra/Mythra and Squirtle, Ivysaur, and Charizard directly next to Pokemon Trainer.

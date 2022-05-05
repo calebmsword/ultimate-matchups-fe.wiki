@@ -1,5 +1,10 @@
-## What languages do we want to translate the site in?
-I want as many as possible. However, there are six languages I have deemed critical:
+## How will you decide what languages to translate the web site?
+The package we are using requires has to be manually configured (you configure JSON files in the `/public` directory). So sadly, since I am not multi-lingual, we will have to use the engine of open-source collaboration to provide translations for the web site.
+ 
+We will have an open-door policy when it comes to translation. **We will accept anyone who offers a translation in any language.**
+
+## Critical languages
+That being said, there are six languages I have deemed critical:
   - English
   - Japanese
   - Spanish
@@ -7,7 +12,7 @@ I want as many as possible. However, there are six languages I have deemed criti
   - German
   - Dutch
 
-The United States, Japan, Mexico and France are the best regions in the world to play Super Smash Bros. Ultimate, as all of these regions have regular tournaments and multiple internationally-recognized competitors. There is also significant talent in the Netherlands and Germany.
+The United States, Japan, Mexico and France are the best regions in the world to play Super Smash Bros. Ultimate, as all of these regions have regular tournaments and multiple internationally-recognized competitors. There is also significant talent in the Netherlands and Germany. In order to make the API have the most thorough data possible, I think it is critical that we allow users from these regions who don't speak English use the sight.
 
 It is continually astounds me that there seems to be no Chinese-speaking players who have had competitive success in Smash. [They do run tournaments over there](https://www.youtube.com/watch?v=3SlM9pNdsN0)... I'm tempted to include Mandarin in the list of critical languages just because of the enormous population over there. I dunno.
 

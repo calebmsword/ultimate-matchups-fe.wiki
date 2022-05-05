@@ -4,7 +4,10 @@ Welcome to the ultimate-matchups-fe wiki! This will be an info dump for now. I'l
 When people access the API to collect MU charts from the userbase, there needs to be a system in place to filter out charts released by skilled/knowledgeable players. Without such a system, it would be possible for inexperienced players to taint the results with unlikely/uninformed charts, or for players to “campaign” by spamming the site with multiple charts to inflate/deflate a character’s MU scores. The solution is to create a verification system not unlike that of Twitter, where users can apply to be denoted as "verified" (NAME PENDING). This will indicate that they are either
  1. a player who has achieved significant competitive success in the community
  2. a player who has demonstrated strong knowledge about the game
-With this system in place, analysts will be able to access the API and choose to filter the results with "trustworthy" data.
+
+With this system in place, analysts will be able to access the API and choose to filter the results with "trustworthy" data. 
+
+The verification process is something we will have to plan out. For now, players will be able to request a verification in their settings page. The user can provide a message that gives an explanation as to who they are and why they think they deserve to be verified. From there, the request will be pending until a user with a MANAGER role approves or denies the request. We will use email to communicate with the user in order to do a "background check" on the user to see if they are who they say are.
 
 A person (who goes by the name PureFire) who made MU chart-based tier lists in the past used the following criteria to determine whether he should add a player’s MU chart to the spreadsheet:
  - Ranked on the PGR or Orionrank during Ultimate's lifespan		
@@ -47,6 +50,10 @@ The United States, Japan, Mexico and France are the best regions in the world to
 It is continually astounds me that there seems to be no Chinese-speaking players who have had competitive success in Smash. [They do run tournaments over there](https://www.youtube.com/watch?v=3SlM9pNdsN0)... I'm tempted to include Mandarin in the list of critical languages just because of the enormous population over there. I dunno.
 
 Looks like Red can speak Tagalog and Waray Waray, so we'll get those off the bat, woohoo!
+
+Some people to consider asking translations from:
+ - Spanish: [AdrianYogi](https://mobile.twitter.com/adrianyogi). He wrote the translation for [this video](https://www.youtube.com/watch?v=btyqVMV1wLI).
+ - Japanese: [AkitoBass](https://twitter.com/AkitoBass). A Japanese translator and fighting game enthusiast. He conducted an interview between an American smash player and a Japanese smash player in [this video](https://www.youtube.com/watch?v=Qye8PdRhoko&t=585s).
 
 ## What do the numbers mean in MU charts?
 Our recommendations are to primarily use the tiers ±1, ±2, and even. For matchups that are advantageous for one character but not overwhelmingly so, use ±1. For matchups that are advantageous enough to the losing player may want to consider picking a different character, choose ±2. If the matchup is more extreme, then use ±3 or ±4.

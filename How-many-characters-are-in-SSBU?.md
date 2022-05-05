@@ -2,7 +2,7 @@ Determining how many characters are in the game is actually a difficult task. Th
 
 The first source of ambiguity comes from the presence of _Echo Fighters_.
 
-## Echo Fighters?
+## Echo Fighters
 
 Echo Fighters are characters whose movesets, animations, assets, and other attributes are very similar. Examples include Marth and Lucina, Ken and Ryu, and Peach and Daisy.
 

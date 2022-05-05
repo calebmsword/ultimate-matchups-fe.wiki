@@ -4,13 +4,11 @@ The first source of ambiguity comes from the presence of _Echo Fighters_.
 
 ## Echo Fighters
 
-Echo Fighters are characters whose movesets, animations, assets, and other attributes are very similar. Examples include Marth and Lucina, Ken and Ryu, and Peach and Daisy.
+Echo Fighters are characters whose movesets, animations, assets, and other attributes are very similar. Examples include Marth and Lucina, Ken and Ryu, and Peach and Daisy. In practice, we can classify Echo Fighters into one of three classes:
 
-In some cases, the characters are **exactly the same**. Characters for whom this is the case are Peach & Daisy or Simon & Richter. However, these characters have individual spots on the game's character select screen. Should we allow users to place them separately in the Matchup Chart Editor even though they should have the exact same matchup spread with every character?
-
-In other cases, the characters are **mostly the same**, but have one or two key differences that have obscure relevance. Pit and Dark Pit are a perfect example. There moveset is exactly the same except for two moves; they each can shoot a projectile that has considerably different behavior, and they have a Side Special that have different knockback angles. In most matchups, these differences will not matter. But occasionally, Dark Pit's faster-moving and harder-hitting arrows can have an advantage in a matchup.
-
-Finally, some Echo Fighters have **enormously impactful differences that easily make them different characters**. Marth and Lucina are a perfect example. Marth has a "tipper" mechanic where his moves do more damage and more knockback if you hit the tip of his sword. Lucina, on the other hand, does the same damage no matter where you hit the opponent. In practice, this difference has proven to have enormous consequences, and most players consider Marth to be _considerably worse_ than Lucina due to his inconsistent damage and power.
+ 1. In some cases, the characters are **exactly the same**. Characters for whom this is the case are Peach & Daisy or Simon & Richter. However, these characters have individual spots on the game's character select screen. Should we allow users to place them separately in the Matchup Chart Editor even though they should have the exact same matchup spread with every character?
+ 2. In other cases, the characters are **mostly the same**, but have one or two key differences that have obscure relevance. Pit and Dark Pit are a perfect example. There moveset is exactly the same except for two moves; they each can shoot a projectile that has considerably different behavior, and they have a Side Special that have different knockback angles. In most matchups, these differences will not matter. But occasionally, Dark Pit's faster-moving and harder-hitting arrows can have an advantage in a matchup.
+ 3. Finally, some Echo Fighters have **enormously impactful differences that easily make them different characters**. Marth and Lucina are a perfect example. Marth has a "tipper" mechanic where his moves do more damage and more knockback if you hit the tip of his sword. Lucina, on the other hand, does the same damage no matter where you hit the opponent. In practice, this difference has proven to have enormous consequences, and most players consider Marth to be _considerably worse_ than Lucina due to his inconsistent damage and power.
 
 The other source of ambiguity in the roster size comes from the character-swap mechanic.
 

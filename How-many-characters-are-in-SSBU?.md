@@ -46,6 +46,6 @@ In my opinion, Pyra and Mythra are just extensions of each other's moveset and s
 **If a players sets the toggles so that all Echo Fighters are Character-Swap characters are distinct, then there are 91 characters in Super Smash Bros. Ultimate.**
 
 ## One more thing about character swap
-Some players who consider the three Pokemon to be distinct characters when creating matchup charts have an unfortunate habit that I personally do not like, and I hope to discourage the practice in the About page on the web site. This practice is ranking the individual Pokemon based on how effectively they counter the opponent when the Pokemon is only used in the situations where it is strong.
+Some players who consider the three Pokemon to be distinct characters do something that I personally do not like: they rank the individual Pokemon in matchups charts NOT by how well the Pokemon would do if you use it by itself for an entire match, but instead on how effectively the Pokemon counters a character when the Pokemon is used with the other two Pokemon.
 
 This leads to confusing situations where a player might consider Pokemon Trainer an even MU, Squirtle to be a **losing** MU, and Ivysaur and Charizard to be a **winning** MU. Does this mean that using Squirtle is better than using all three Pokemon together? No, it doesn't. How confusing!

@@ -1,5 +1,7 @@
 ## How will you decide what languages to translate the web site?
 The package we are using requires has to be manually configured (you configure JSON files in the `/public` directory). So sadly, since I am not multi-lingual, we will have to use the engine of open-source collaboration to provide translations for the web site.
+
+There is software that can suggest translations for you and manage the JSON files. So for some of the generic pages without a lot of Smash lingo (the login/register pages) we can consider auto-translating these sections.
  
 We will have an open-door policy when it comes to translation. **We will accept anyone who offers a translation in any language.**
 

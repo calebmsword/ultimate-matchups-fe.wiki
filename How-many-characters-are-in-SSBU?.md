@@ -49,3 +49,5 @@ In my opinion, Pyra and Mythra are just extensions of each other's moveset and s
 Some players who consider the three Pokemon to be distinct characters do something that I personally do not like: they rank the individual Pokemon in matchups charts NOT by how well the Pokemon would do if you use it by itself for an entire match, but instead on how effectively the Pokemon counters a character when the Pokemon is used with the other two Pokemon.
 
 This leads to confusing situations where a player might consider Pokemon Trainer an even MU, Squirtle to be a **losing** MU, and Ivysaur and Charizard to be a **winning** MU. Does this mean that using Squirtle is better than using all three Pokemon together? No, it doesn't. How confusing!
+
+I strongly dislike this practice and am considering discouraging it in the About section in for the web site. Maybe I won't.

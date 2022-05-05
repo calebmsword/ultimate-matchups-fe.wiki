@@ -1,5 +1,3 @@
-Welcome to the ultimate-matchups-fe wiki! This will be an info dump for now. I'll considering organizing this in the future.
-
 ## What does it mean for a user to be verified?
 When people access the API to collect MU charts from the userbase, there needs to be a system in place to filter out charts released by skilled/knowledgeable players. Without such a system, it would be possible for inexperienced players to taint the results with unlikely/uninformed charts, or for players to “campaign” by spamming the site with multiple charts to inflate/deflate a character’s MU scores. The solution is to create a verification system not unlike that of Twitter, where users can apply to be denoted as "verified" (NAME PENDING). This will indicate that they are either
  1. a player who has achieved significant competitive success in the community

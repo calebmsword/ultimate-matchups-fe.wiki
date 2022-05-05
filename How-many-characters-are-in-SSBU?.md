@@ -28,14 +28,21 @@ Here are all of the characters that lead ambiguity in the roster size for Super 
  - Pokemon Trainer, Squirtle, Ivysaur, Charizard (Character-Swap)
  - Pyra/Mythra, Pyra, Mythra (Character-Swap)
 
-The solution I suggest **is to let the user decide** which characters to include in their chart. We will let the user toggle each pair/triplet/quadruplet individually as a setting in the options modal.
+Technically, [the official Super Smash Bros. Ultimate web site](https://www.smashbros.com/en_US/fighter/) considers Marth & Lucina, Chrom & Roy, and Ken & Ryu to be Echo Fighters. However, the competitive community more or less unanimously considers these six characters to be completely distinct characters due to the many impactful differences in the character models, hitboxes, moveset attributes, and other qualities. 
 
-In case your curious, here is my personal choices:
- - Peach, Daisy: Only show one
- - Simon, Richter: Only show one
- - Samus, Dark Samus: Place both characters
- - Pit, Dark Pit: Place both characters
+Which of these characters, then, should be distinct characters in our MU editor? The solution I suggest **is to let the user decide** which characters are distinct. We will let the user toggle each pair/triplet/quadruplet individually as a setting in the options modal.
+
+In case you were curious, here is my personal opinion:
+ - Peach, Daisy: Characters are the same
+ - Simon, Richter: Characters are the same
+ - Samus, Dark Samus: Characters are distinct
+ - Pit, Dark Pit: Characters are distinct
  - Pokemon Trainer: Do not count individual Pokemon as separate characters
  - Pyra/Mythra: Do not count Pyra/Mythra as separate characters
 
 In my opinion, Pyra and Mythra are just extensions of each other's moveset and should be considered one character when creating MU charts. The same goes for Pokemon Trainer. I don't make a separate character slot for Fox if my opponent chooses to never use Fox's Utilt, do I? The same goes for Pokemon Trainer and Pyra/Mythra.
+
+## One more thing about character swap
+Some players who consider the three Pokemon to be distinct characters when creating matchup charts have an unfortunate habit that I personally do not like, and I hope to discourage the practice in the About page on the web site. This practice is ranking the individual Pokemon based on how effectively they counter the opponent when the Pokemon is only used in the situations where it is strong.
+
+This leads to confusing situations where a player might consider Pokemon Trainer an even MU, Squirtle to be a **losing** MU, and Ivysaur and Charizard to be a **winning** MU. Does this mean that using Squirtle is better than using all three Pokemon together? No, it doesn't. How confusing!

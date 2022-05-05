@@ -1,0 +1,41 @@
+Determining how many characters are in the game is actually a difficult task. This makes it difficult for people like us, who have to choose a number of characters to display in the Matchup Chart Editor.
+
+The first source of ambiguity comes from the presence of _Echo Fighters_.
+
+## Echo Fighters?
+
+Echo Fighters are characters whose movesets, animations, assets, and other attributes are very similar. Examples include Marth and Lucina, Ken and Ryu, and Peach and Daisy.
+
+In some cases, the characters are **exactly the same**. Characters for whom this is the case are Peach & Daisy or Simon & Richter. However, these characters have individual spots on the game's character select screen. Should we allow users to place them separately in the Matchup Chart Editor even though they should have the exact same matchup spread with every character?
+
+In other cases, the characters are **mostly the same**, but have one or two key differences that have obscure relevance. Pit and Dark Pit are a perfect example. There moveset is exactly the same except for two moves; they each can shoot a projectile that has considerably different behavior, and they have a Side Special that have different knockback angles. In most matchups, these differences will not matter. But occasionally, Dark Pit's faster-moving and harder-hitting arrows can have an advantage in a matchup.
+
+Finally, some Echo Fighters have **enormously impactful differences that easily make them different characters**. Marth and Lucina are a perfect example. Marth has a "tipper" mechanic where his moves do more damage and more knockback if you hit the tip of his sword. Lucina, on the other hand, does the same damage no matter where you hit the opponent, but here damage and knockback aren't as high as Marth's tippers. In practice, this difference has proven to have enormous consequences, and most players consider Marth to be _considerably worse_ than Lucina due to his inconsistent damage and power.
+
+The other source of ambiguity in the roster size comes from the character-swap mechanic.
+
+## Character-Swap
+There are two characters on the character select screen who feature a "character-swap" mechanic. For example, Pokemon Trainer is actually three complete characters in one package; the player plays as Squirtle, Ivysaur, or Charizard, and by pressing down special, the player can swap from one of the three Pokemon to another. Pyra/Mythra have the exact same mechanic, but with two characters (Pyra and Mythra) instead of three.
+
+This makes it difficult because a player _could_ choose to play Squirtle only and never swap to another Pokemon when playing Pokemon Trainer. Then should we consider Pokemon Trainer to actually be four distinct characters? 
+
+## Our solution
+Here are all of the characters that lead ambiguity in the roster size for Super Smash Bros. Ultimate:
+ - Peach, Daisy (Echo Fighters)
+ - Samus, Dark Samus (Echo Fighters)
+ - Simon, Richter (Echo Fighters)
+ - Pit, Dark Pit (Echo Fighters)
+ - Pokemon Trainer, Squirtle, Ivysaur, Charizard (Character-Swap)
+ - Pyra/Mythra, Pyra, Mythra (Character-Swap)
+
+The solution I suggest **is to let the user decide** which characters to include in their chart. We will let the user toggle each pair/triplet/quadruplet individually as a setting in the options modal.
+
+In case your curious, here is my personal choices:
+ - Peach, Daisy: Only show one
+ - Simon, Richter: Only show one
+ - Samus, Dark Samus: Place both characters
+ - Pit, Dark Pit: Place both characters
+ - Pokemon Trainer: Do not count individual Pokemon as separate characters
+ - Pyra/Mythra: Do not count Pyra/Mythra as separate characters
+
+In my opinion, Pyra and Mythra are just extensions of each other's moveset and should be considered one character when creating MU charts. The same goes for Pokemon Trainer. I don't make a separate character slot for Fox if my opponent chooses to never use Fox's Utilt, do I? The same goes for Pokemon Trainer and Pyra/Mythra.

@@ -23,4 +23,12 @@ I am willing to spend money on these critical languages if we have to. Some peop
 ## Miscellaneous translation notes
 It is continually astounds me that there seems to be no Chinese-speaking players who have had competitive success in Smash. [They do run tournaments over there](https://www.youtube.com/watch?v=3SlM9pNdsN0)... I'm tempted to include Mandarin in the list of critical languages just because of the enormous population over there. I dunno.
 
+UPDATE: Welp, looks there is a Chinese Smash community. It was so easy to find by googling that I'm a bit embarrassed:
+ - Beijing Smash: https://twitter.com/beijing_smash
+ - Smash Shanghai: https://twitter.com/SmashShanghai
+ - Team Smash Asia: https://twitter.com/teamsmashasia
+ - Hong Kong Smash Bros. Club: https://twitter.com/hksbcofficial
+ 
+There's a good chance I will add Chinese to the critical languages list.
+
 Looks like Red can speak Tagalog and Waray Waray, so we'll get those off the bat, woohoo!

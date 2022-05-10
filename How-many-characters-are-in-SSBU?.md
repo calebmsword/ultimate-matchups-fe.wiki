@@ -17,8 +17,9 @@ There are two characters on the character select screen who feature a "character
 
 This makes it difficult because a player _could_ choose to play Squirtle only and never swap to another Pokemon when playing Pokemon Trainer. Then should we consider Pokemon Trainer to actually be four distinct characters? 
 
-## Our solution
-Here are all of the characters that lead ambiguity in the roster size for Super Smash Bros. Ultimate:
+## Can you list all of the characters who lead to ambiguity in the roster size?
+
+Here are all of the characters that lead to ambiguity in the roster size for Super Smash Bros. Ultimate:
  - Peach, Daisy (Echo Fighters)
  - Samus, Dark Samus (Echo Fighters)
  - Simon, Richter (Echo Fighters)
@@ -26,11 +27,15 @@ Here are all of the characters that lead ambiguity in the roster size for Super 
  - Pokemon Trainer, Squirtle, Ivysaur, Charizard (Character-Swap)
  - Pyra/Mythra, Pyra, Mythra (Character-Swap)
 
-Technically, [the official Super Smash Bros. Ultimate web site](https://www.smashbros.com/en_US/fighter/) considers Marth & Lucina, Chrom & Roy, and Ken & Ryu to be Echo Fighters. However, the competitive community more or less unanimously considers these six characters to be completely distinct characters due to the many impactful differences in the character models, hitboxes, moveset attributes, and other qualities. 
+Technically, [the official Super Smash Bros. Ultimate web site](https://www.smashbros.com/en_US/fighter/) considers Marth & Lucina, Chrom & Roy, and Ken & Ryu to be Echo Fighters. However, the competitive community unanimously considers these six characters to be completely distinct due to the many impactful differences in their moveset attributes.
 
-Which of these characters, then, should be distinct characters in our MU editor? The solution I suggest **is to let the user decide** which characters are distinct. We will let the user toggle each pair/triplet/quadruplet individually as a setting in the options modal.
+## Our solution
 
-In case you were curious, here is my personal opinion:
+Which of these characters, then, should be distinct characters in our MU editor? The solution I suggest **is to let the user decide which characters are distinct**. We will let the user toggle each pair/triplet/quadruplet individually as a setting in the options modal.
+
+## My opinion
+
+This doesn't matter, I just added this here in case you were curious. If it were up to me, here are the characters I would consider distinct:
  - Peach, Daisy: Characters are the same
  - Simon, Richter: Characters are the same
  - Samus, Dark Samus: Characters are distinct
@@ -46,6 +51,11 @@ In my opinion, Pyra and Mythra are just extensions of each other's moveset and s
 ## One more thing about character swap
 Some players who consider the three Pokemon to be distinct characters do something that I personally do not like: they rank the individual Pokemon in matchups charts NOT by how well the Pokemon would do if you use it by itself for an entire match, but instead on how effectively the Pokemon counters a character when the Pokemon is used with the other two Pokemon.
 
-This leads to confusing situations where a player might consider Pokemon Trainer an even MU, Squirtle to be a **losing** MU, and Ivysaur and Charizard to be a **winning** MU. Does this mean that using Squirtle is better than using all three Pokemon together? No, it doesn't. How confusing!
+This leads to confusing situations. I've seen charts were a player (say a Sheik player) creates a MU chart where they list
+ - Pokemon Trainer as an even MU
+ - Squirtle as a **losing** MU
+ - Ivysaur and Charizard as **winning** MUs
 
-I strongly dislike this practice and am considering discouraging it in the About section in for the web site. Maybe I won't.
+Does this player think that it's better for a Pokemon Trainer to use Squirtle only instead of using all three Pokemon? No, they don't. How confusing!
+
+I strongly dislike this practice and am considering discouraging it in the About section in for the web site.
